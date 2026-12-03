@@ -2,3 +2,4 @@ dist/
 *.txt
 !allergens.txt
 payment.env
+todo.md
